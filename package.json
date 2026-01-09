@@ -1,0 +1,36 @@
+{
+  "name": "easycita-tfm",
+  "version": "1.0.0",
+  "description": "Proyecto EasyCITA TFM",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/franxarandax/easycita-tfm.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/franxarandax/easycita-tfm/issues"
+  },
+  "homepage": "https://github.com/franxarandax/easycita-tfm#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "debug": "^4.4.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.21.0",
+    "mongoose": "^8.20.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
